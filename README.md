@@ -1,16 +1,14 @@
-## Hi there 👋
+# Greetings, I'm RubyCorgi84 🧠
 
-<!--
-**RubyCorgi84/RubyCorgi84** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mobile developer · native Korean, fluent Malay
 
-Here are some ideas to get you started:
+> Sup! I'm a CS student who enjoys reading. Building with Python. Playing with databases.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a mobile developer. Stay curious. Based in Guadalajara Mexico.
+
+**What do you work with?**
+Rust & WebAssembly, TypeScript & Node.js, Python & SQL, Go & PostgreSQL, JavaScript & React.
+
+**What are you interested in?**
+Mostly open source and web performance.
